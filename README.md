@@ -1,1 +1,0 @@
-# CodeAlpha-Task--Protein-structure-Prediction

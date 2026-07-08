@@ -1,0 +1,32 @@
+# CodeAlpha Bioinformatics Internship
+
+## Task: Protein Structure Prediction
+
+### Overview
+This repository contains the work completed for Task 3 of the CodeAlpha Bioinformatics Internship. The objective of this task was to predict the three-dimensional structure of a protein and visualize it using bioinformatics tools.
+
+### Internship Details
+- Internship: CodeAlpha Bioinformatics Internship
+- Domain: Bioinformatics
+- Task: Protein Structure Prediction
+
+### Tools Used
+- UniProt
+- SWISS-MODEL
+- AlphaFold DB
+- PyMOL
+- Chimera
+- Microsoft Word
+
+### Repository Contents
+- Protein Structure Prediction Report (PDF)
+- Structure Images
+- README.md
+
+### Skills Gained
+- Protein Structure Prediction
+- Structural Visualization
+- Molecular Biology Analysis
+- Scientific Documentation
+
+Thank you, CodeAlpha, for providing this internship opportunity.
